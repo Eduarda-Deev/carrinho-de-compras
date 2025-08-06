@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <title>Produtos</title>
+    <link rel="stylesheet" href="CSS/Produtos.css">
+
+</head>
+
+<body>
+    <header class="header bg-body-tertiary">
+
+        <!-- Navegação -->
+        <nav class="navbar navbar-expand-lg">
+
+            <ul class="navbar-nav mx-auto">
+
+                <!-- dark mode -->
+                <nav class="navbar navbar-expand-lg">
+                    <button id="darkModeToggle" class="btn btn-outline-dark">Modo Escuro</button>
+                </nav>
+
+                <!-- Logo da loja -->
+                <img src="img/logo.png" alt="Logo Dev NewClothes" class="logo" style="height: 60px;">
+
+                <!-- Carrinho -->
+                <a href="carrinho.html" class="cart-icon position-relative" title="Ver carrinho">
+                    <i class="bi bi-cart-check" style="font-size: 2.5rem;"></i>
+                    <span id="cart-count"
+                        class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+                </a>
+
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="Inicio.html">Página Inicial</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Login.html">Login</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="sobreNos.html">Sobre Nós</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="produtos.html">Produtos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contato.html">Contato</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="ajuda.html">Ajuda</a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <h1 class="text-center">Produtos:</h1>
+    <p class="text-center">Confira nossas novidades e aproveite para garantir as peças mais desejadas da coleção!</p>
+
+    <section class="container mt-5 d-flex flex-wrap gap-4 justify-content-center">
+
+        <!-- Produto 1 -->
+        <div class="card" style="width: 15rem;">
+            <img src="img/vestido 1.png" class="card-img-top" alt="Vestido VERÃO">
+            <div class="card-body">
+                <h5 class="card-title">Vestido VERÃO</h5>
+                <p class="card-text">Elegância fresca para dias ensolarados 🌼<br>Vestido longo floral com leveza e
+                    romantismo.</p>
+                <p>R$ 150,00</p>
+                <button class="btn btn-primary add-to-cart" data-name="Vestido VERÃO" data-price="150"
+                    data-img="img/vestido 1.png">
+                    Adicionar
+                </button>
+            </div>
+        </div>
+
+        <!-- Produto 2 -->
+        <div class="card" style="width: 15rem;">
+            <img src="img/camiseta 1.png" class="card-img-top" alt="Camiseta AMOR">
+            <div class="card-body">
+                <h5 class="card-title">Camiseta AMOR</h5>
+                <p class="card-text">Peça queridinha da coleção: camiseta "AMOR", leve, estilosa e cheia de
+                    personalidade.</p>
+                <p>R$ 50,00</p>
+                <button class="btn btn-primary add-to-cart" data-name="Camiseta AMOR" data-price="50"
+                    data-img="img/camiseta 1.png">
+                    Adicionar
+                </button>
+            </div>
+        </div>
+
+        <!-- Produto 3 -->
+        <div class="card" style="width: 15rem;">
+            <img src="img/camiseta 2.png" class="card-img-top" alt="Camiseta CÁPSULA">
+            <div class="card-body">
+                <h5 class="card-title">Camiseta CÁPSULA</h5>
+                <p class="card-text">Nova camiseta da coleção cápsula 🌞🌙🌼 – Leveza, natureza e misticismo.</p>
+                <p>R$ 60,00</p>
+                <button class="btn btn-primary add-to-cart" data-name="Camiseta CÁPSULA" data-price="60"
+                    data-img="img/camiseta 2.png">
+                    Adicionar
+                </button>
+            </div>
+        </div>
+
+        <!-- Produto 4 -->
+        <div class="card" style="width: 15rem;">
+            <img src="img/Calça 1.png" class="card-img-top" alt="Calça Verde Menta">
+            <div class="card-body">
+                <h5 class="card-title">Calça Verde Menta</h5>
+                <p class="card-text">Wide leg soltinha, confortável e super estilosa 💚</p>
+                <p>R$ 120,00</p>
+                <button class="btn btn-primary add-to-cart" data-name="Calça Verde Menta" data-price="120"
+                    data-img="img/Calça 1.png">
+                    Adicionar
+                </button>
+            </div>
+        </div>
+
+        <!-- Produto 5 -->
+        <div class="card" style="width: 15rem;">
+            <img src="img/shorts 1.png" class="card-img-top" alt="Shorts Jeans">
+            <div class="card-body">
+                <h5 class="card-title">Shorts Jeans</h5>
+                <p class="card-text">Clássico do verão ☀️ – Corte reto, cintura alta, versátil e moderno.</p>
+                <p>R$ 80,00</p>
+                <button class="btn btn-primary add-to-cart" data-name="Shorts Jeans" data-price="80"
+                    data-img="img/shorts 1.png">
+                    Adicionar
+                </button>
+            </div>
+        </div>
+    </section>
+
+    </section>
+
+    <script>
+        // Adicionar produtos ao carrinho //
+        document.addEventListener('DOMContentLoaded', () => {
+            const buttons = document.querySelectorAll('.add-to-cart');
+
+            buttons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const name = btn.dataset.name;
+                    const price = parseFloat(btn.dataset.price);
+                    const img = btn.dataset.img;
+
+                    const produto = { name, price, img, qty: 1 };
+
+                    let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+                    const itemExistente = cart.find(item => item.name === produto.name);
+                    if (itemExistente) {
+                        itemExistente.qty += 1;
+                    } else {
+                        cart.push(produto);
+                    }
+
+                    localStorage.setItem('cart', JSON.stringify(cart));
+                    alert(`${name} foi adicionado ao carrinho!`);
+                });
+            });
+        });
+
+        // Script para o Dark Mode
+        const toggleButton = document.getElementById('darkModeToggle');
+        const body = document.body;
+
+        toggleButton.addEventListener('click', () => {
+            body.classList.toggle('dark-mode');
+            if (body.classList.contains('dark-mode')) {
+                toggleButton.textContent = 'Modo Claro';
+            } else {
+                toggleButton.textContent = 'Modo Escuro';
+            }
+        });
+
+        // Script para o contador do carrinho
+        function updateCartCounter() {
+            // Obter o carrinho do localStorage ou inicializar como um array vazio
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const cartCounter = document.getElementById('cart-count');
+
+            if (cartCounter) {
+                const totalItems = cart.reduce((acc, item) => acc + item.qty, 0);
+                cartCounter.textContent = totalItems;
+
+                // Mostra/esconde o contador
+                if (totalItems > 0) {
+                    cartCounter.style.display = 'inline';
+                } else {
+                    cartCounter.style.display = 'none';
+                }
+            }
+        }
+
+        // Atualiza o contador quando a página é carregada
+        document.addEventListener('DOMContentLoaded', updateCartCounter);
+    </script>
+</body>
+
+</html>
